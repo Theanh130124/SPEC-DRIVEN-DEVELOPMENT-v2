@@ -31,10 +31,10 @@ npm install -g @fission-ai/openspec@latest
 
 openspec --version
 
-openspec init  -> Enter -> chon cac AI
+openspec init  -> Enter -> chon cac AI  -> nếu lỡ quên chọn claude (cài claude trên VScode trc) -> openspec init --tools claude
 
 
-claude -> openspec ... -> cac tinh nang dc the vao claude
+claude -> /openspec ... -> cac tinh nang dc the vao claude -> kiểm tra trong claude có chưa
 ```
 
 1. SPECIFY :PO nêu ý tưởng AI spec -> PO duyệt
@@ -48,3 +48,21 @@ claude -> openspec ... -> cac tinh nang dc the vao claude
 9. Converge : So code với spec thiếu thì làm tiếp 
 
 <img width="467" height="567" alt="image" src="https://github.com/user-attachments/assets/b3906723-a1ff-4916-bd11-7e87c61f879a" />
+
+
+openspec/changes/add-task-creation/
+├── proposal.md    ← Tại sao làm, làm gì
+├── specs/         ← Đặc tả yêu cầu chi tiết (định dạng Given/When/Then)
+├── design.md      ← Phương án kỹ thuật
+└── tasks.md       ← Danh sách nhiệm vụ triển khai
+
+
+
+
+-> chạy lệnh 
+
+-> Nó sẽ gợi ý thiết kế cho chức năng đó 
+
+```
+/openspec:proposal Thêm chức năng task mới: ô nhập tiêu đề + nút "Thêm", POST /tasks, tiêu đề bắt buộc và tối đa 200 ký tự
+```
